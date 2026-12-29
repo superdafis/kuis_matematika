@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "Libertinus Math";
+  src: url("Libertinus_Math/LibertinusMath-Regular.ttf") format("TrueType");
+}
+
+body {
+  font-family: "Libertinus Math";
+}
+
+header {
+  text-align: center;
+  margin: 100px 0 5rem;
+}
+h2.title {
+  font-size: 2rem;
+}
+
+h5.card-title {
+  font-size: 1.5rem;
+  margin: auto;
+}
+
+.card {
+  max-width: 240px;
+  margin: 0 auto 1.2rem;
+  box-shadow: 0 0 12px #012374;
+}
+
+#item-quiz {
+  padding-top: 150px;
+}
+
+#quiz {
+  padding: 150px 0;
+  margin-top: 150px;
+}
+
+#quiz form input {
+  border: 2px solid black;
+}
+
+#quiz form span {
+  font-size: 22.4px;
+}
+
+#quiz form input:focus {
+  box-shadow: none;
+  border: 2px solid #012374;
+}
